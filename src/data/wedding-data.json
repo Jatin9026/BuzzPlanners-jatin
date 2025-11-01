@@ -1,0 +1,106 @@
+{
+  "couple": {
+    "names": "Akriti & Sanchit",
+    "hashtag": "#SaAki"
+  },
+  "eventDetails": {
+    "date": "29 – 30 November 2025",
+    "targetDate": "2025-11-25T00:00:00",
+    "venueName": "Deventure Shimla Hills",
+    "location": "Himachal Pradesh",
+    "tagline": "Two days of love, laughter, music & mountains"
+  },
+  "images": {
+    "logo": "/images/logo.png",
+    "profile": "/images/profile.png",
+    "scheduleIcon": "/images/mountain.jpg",
+    "countdownBand": "/images/band.png",
+    "venueGallery": [
+      {
+        "thumbnail": "/images/stay1.png",
+        "subImages": [
+          "/images/stay2.jpg",
+          "/images/stay3.jpg",
+          "/images/stay4.jpg"
+        ]
+      },
+      {
+        "thumbnail": "/images/stay4.jpg",
+        "subImages": [
+          "/images/stay2.jpg",
+          "/images/stay3.jpg",
+          "/images/stay4.jpg"
+        ]
+      },
+      {
+        "thumbnail": "/images/stay5.jpg",
+        "subImages": [
+          "/images/stay2.jpg",
+          "/images/stay3.jpg",
+          "/images/stay4.jpg"
+        ]
+      },   {
+        "thumbnail": "/images/stay2.jpg",
+        "subImages": [
+          "/images/stay2.jpg",
+          "/images/stay3.jpg",
+          "/images/stay4.jpg"
+        ]
+      }
+    ]
+  },
+  "story": {
+    "title": "Our Story",
+    "paragraphs": [
+      "It was serendipity that we met at a party (of course!). After many \"so when's the date?\" nudges from family and friends, the wait is finally over.",
+      "She's mercurial with premium-grade tantrums; he answers life with a steady \"chill hai.\" He brews chai and cooks like it's a love language; she brings cricket scores, new flavours, and a circle of friends. We love a good party and a house full of people—happiest with a crowd and a view.",
+      "#SaAki (aka Saaqi) because it's part us, part poetry—the one who keeps the mehfil alive, refilling the jaam of love, joy and celebration."
+    ],
+    "closing": "We built this website together to make your plans easy, and we can't wait to spend two days in the hills with you."
+  },
+  "schedule": [
+    {
+      "dayTitle": "Day 1 — Saturday, 29 November 2025",
+      "events": [
+        { "name": "Hues of the Hills", "subtitle": "Haldi & Mehndi celebration", "time": "1:00 PM onwards" },
+        { "name": "The Sangeet Soiree", "subtitle": "An evening of music & dance", "time": "7:00 PM onwards" },
+        { "name": "Welcome Dinner", "subtitle": "Casual dinner & drinks", "time": "9:00 PM onwards" }
+      ]
+    }
+  ],
+  "lookbook": {
+    "title": "The Lookbook",
+    "subtitle": "Dress for the wedding vibes",
+    "themes": [
+      { "tag": "Pop in Green & Yellow", "event": "Hues of the Hills", "subtitle": "Haldi & Mehndi", "tips": ["Bright, fun colors", "Easy to move in", "Cotton or light fabrics"] },
+      { "tag": "Glamorous Gold & Royal Blue", "event": "Sangeet Soiree", "subtitle": "Music & Dance Night", "tips": ["Elegant cocktail attire", "Shimmer and shine", "Comfortable dancing shoes"] },
+      { "tag": "Pastels & Florals", "event": "Wedding Ceremony", "subtitle": "The Main Event", "tips": ["Graceful traditional wear", "Soft, elegant colors", "Keep it classy"] }
+    ]
+  },
+  "venue": {
+    "title": "Venue",
+    "subtitle": "Basecamp for the big event",
+    "name": "Deventure Shimla Hills",
+    "location": "Kandaghat, Himachal Pradesh",
+    "googleMapsUrl": "https://maps.app.goo.gl/12345ABCDE",
+    "specialFeaturesTitle": "What Makes This Venue Special",
+    "features": [
+      { "title": "All Functions, One Venue", "content": "Everything happens at this gorgeous location" },
+      { "title": "Check-in & Check-out", "content": "29 Nov (12 noon) • 1 Dec (by 11 AM)" },
+      { "title": "Scenic Views", "content": "Breathtaking Himalayan vistas from every corner." }
+    ]
+  },
+  "weather": {
+    "title": "Weather & Packing",
+    "day": { "temp": "10-15°C", "desc": "Light sweater weather" },
+    "evening": { "temp": "5-7°C", "desc": "Warm jacket needed" },
+    "tip": "Mountain nip alert! Bring warm layers and choose outfits that stay cozy through the night."
+  },
+  "countdownLabels": {
+    "top": "Machate Hain Chalo...",
+    "bottom": "Yaad Rakhna! Machana Hai."
+  },
+  "footer": {
+    "credits": "Magic Square"
+  }
+}

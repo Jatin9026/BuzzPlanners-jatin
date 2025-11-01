@@ -1,0 +1,53 @@
+{
+  "name": "buzz-planners",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node init && next dev --turbopack",
+    "build": "node init && next build",
+    "export": "next build",
+    "start": "node init && next start",
+    "lint": "next lint",
+    "deploy:build": "next build",
+    "deploy:start": "NODE_ENV=production npm start",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop buzzplanners",
+    "pm2:restart": "pm2 restart buzzplanners",
+    "pm2:logs": "pm2 logs buzzplanners"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/material": "^7.3.4",
+    "@mui/system": "^7.3.3",
+    "@types/react-datepicker": "^6.2.0",
+    "axios": "^1.10.0",
+    "bootstrap": "^5.3.7",
+    "bootstrap-icons": "^1.13.1",
+    "lucide-react": "^0.525.0",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.18.1",
+    "next": "15.3.5",
+    "rc-slider": "^11.1.8",
+    "react": "^19.0.0",
+    "react-bootstrap": "^2.10.10",
+    "react-calendar": "^6.0.0",
+    "react-date-picker": "^11.0.0",
+    "react-datepicker": "^8.7.0",
+    "react-day-picker": "^9.8.1",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0",
+    "react-select": "^5.10.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/bootstrap": "^5.2.10",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.5",
+    "typescript": "^5"
+  }
+}
